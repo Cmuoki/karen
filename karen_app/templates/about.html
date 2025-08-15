@@ -1,0 +1,81 @@
+{% load static %}
+{% include 'navbar.html' %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Karen Chess Club</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: Arial, sans-serif;
+        }
+        .about-section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 20px;
+            background: white;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            border-radius: 10px;
+        }
+        .about-section h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+        .about-section h2 {
+            color: #444;
+            margin-top: 30px;
+        }
+        .highlight {
+            color: #b8860b;
+            font-weight: bold;
+        }
+        .contact-info {
+            text-align: center;
+            margin-top: 30px;
+            padding: 20px;
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="about-section">
+        <h1>About Karen Chess Club</h1>
+        <p>
+            At <span class="highlight">Karen Chess Club</span>, chess is more than a game — it’s a tool for shaping minds and character.
+            While our students regularly achieve outstanding tournament results, our true goal goes beyond trophies.
+            We teach young people to think critically, make confident decisions, and conduct themselves with respect both on and off the board.
+        </p>
+        <p>
+            We believe chess builds <strong>discipline, etiquette, and confidence</strong>. Through each move, our members learn 
+            problem-solving, patience, and resilience — skills that serve them throughout life.
+        </p>
+
+        <h2>Our Programs</h2>
+        <ul>
+            <li><strong>Schools & Institutions:</strong> Fully managed chess programs, including professional coaching, curriculum, and competition preparation. We offer flexible rates — fixed term, per-class, or revenue share models — to suit your needs.</li>
+            <li><strong>Private Coaching:</strong> One-on-one or small group sessions tailored for tournament preparation, accelerated learning, and personalised training — available in-person or online.</li>
+            <li><strong>Membership Options:</strong> Bronze, Silver, and Gold packages to fit different learning needs and budgets, offering perks such as group classes, analysis sessions, and tournament entry discounts.</li>
+        </ul>
+
+        <h2>Why Choose Us?</h2>
+        <p>
+            We stand out because we don’t just train winners on the chessboard — we help raise strategic thinkers ready for life’s challenges.
+            Every student receives structured guidance, skill progress tracking, and the support of a thriving chess community.
+        </p>
+
+        <div class="contact-info">
+            <h3>Contact Us</h3>
+            <p><strong>Griffins Williams</strong></p>
+            <p>📞 +254 742 929 129 | WhatsApp: 0712 528 497 / 0762 054 747</p>
+            <p>Email: info@karenchessclub.com</p>
+        </div>
+    </div>
+</body>
+</html>
+

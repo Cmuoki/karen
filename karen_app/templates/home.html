@@ -1,0 +1,17 @@
+{% load static %}
+
+{% include 'navbar.html' %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Karen Chess Club</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body style="background-image: url('{% static 'images/chess.jpg' %}'); background-size: cover; background-position: center; height: 100vh; color: white; text-align: center;">
+    <div style="background: rgba(0,0,0,0.5); padding: 20px;">
+        <h1>Welcome to Karen Chess Club</h1>
+        <p>Chess is our medium. Character is our mission.</p>
+        <a href="{% url 'services' %}" style="background: gold; padding: 10px 20px; color: black; text-decoration: none;">See Our Services</a>
+    </div>
+</body>
+</html>
